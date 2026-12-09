@@ -84,7 +84,7 @@ export const projects: ProjectItem[] = [
     outcome: "",
     githubUrl: "",
   },
-  {
+   {
     slug: "workshop-management-system",
     title: "Workshop Management System",
     status: "Completed",
@@ -92,6 +92,18 @@ export const projects: ProjectItem[] = [
     image: process.env.PUBLIC_URL + "/projects/workshop.png",
     summary: "A workshop management application built with VB.NET.",
     techStack: ["VB.NET", "CSC301 Visual Programming"],
+    problem: "",
+    solution: "",
+    outcome: "",
+    githubUrl: "",
+  },
+   {
+    slug: "networking-project",
+    title: "Ethernet Cable Construction and Network Troubleshooting (Photo Unavailable)",
+    status: "Completed",
+    type: "Academic",
+    summary: "A workshop management application built with VB.NET.",
+    techStack: ["Cisco Packet Tracer", "ITT300 Introduction to Data Communication"],
     problem: "",
     solution: "",
     outcome: "",
