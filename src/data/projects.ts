@@ -22,7 +22,7 @@ export const projects: ProjectItem[] = [
   {
     slug: "race-telemetry-analyzer",
     title: "Race Telemetry Analyzer",
-    status: "In progress",
+    status: "Completed",
     type: "Personal",
     image: process.env.PUBLIC_URL + "/projects/analyzer.png",
     summary: "A Python tool for analysing race telemetry data.",
